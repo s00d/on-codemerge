@@ -3,7 +3,7 @@
 [![npm license](https://img.shields.io/npm/l/on-codemerge?style=for-the-badge)](https://github.com/s00d/on-codemerge/blob/main/LICENSE)
 [![npm type definitions](https://img.shields.io/npm/types/on-codemerge?style=for-the-badge)](https://www.npmjs.com/package/on-codemerge)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-14b8a6?style=for-the-badge)](https://s00d.github.io/on-codemerge/)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 <p align="center">
   <img src="https://github.com/s00d/on-codemerge/blob/main/branding/banner-readme.png?raw=true" alt="on-codemerge" width="720">
